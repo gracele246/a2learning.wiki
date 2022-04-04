@@ -8,5 +8,5 @@
 
 **Time complexity**
 It is the worst one out of all of them because it looks at 2 numbers. It is the least effective method overall. 
-
+Divide them into sorted and unsorted array 
 
